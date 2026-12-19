@@ -1,11 +1,11 @@
 # IEUStudia usage
 
-Updated 2026-12-17, from GitHub's download counters (kept every day since 2026-12-16). How the counting works, and what it misses: [below](#how-to-read-this).
+Updated 2026-12-18, from GitHub's download counters (kept every day since 2026-12-16). How the counting works, and what it misses: [below](#how-to-read-this).
 
 | Active copies | |
 |---|---:|
-| on 2026-12-17 | 1 |
-| on 2026-12-17, every version (`active.txt`) | - |
+| on 2026-12-18 | 0 |
+| on 2026-12-18, every version (`active.txt`) | - |
 | this week so far (2026-W51) | - |
 | last week (2026-W50) | - |
 | this month so far (2026-12) | - |
@@ -39,7 +39,7 @@ How many copies used each part at least once that week.
 | Opened the Calendar | - | - | - | - | - | - |
 | Exported something | - | - | - | - | - | - |
 
-## Copies per version on 2026-12-17
+## Copies per version on 2026-12-18
 
 Not known yet (it needs two days of snapshots).
 
